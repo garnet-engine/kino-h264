@@ -2,7 +2,7 @@ require "spec"
 require "file_utils"
 require "json"
 require "../src/kino-h264"
-require "../../kino-mp4/src/kino-mp4"
+require "kino-mp4"
 
 private def check_prefix_free(entries : Enumerable(Kino::H264::CAVLC::VLC), expected_sum : UInt64 = 65_536_u64) : Nil
   used = Slice(Bool).new(65_536, false)
