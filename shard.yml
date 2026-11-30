@@ -1,0 +1,7 @@
+name: kino-h264
+version: 0.1.0
+description: Pure-Crystal H.264 / AVC Constrained Baseline video stream encoder
+crystal: ">= 1.19.1"
+license: MIT
+authors:
+  - Stephen Belanger <admin@stephenbelanger.com>
