@@ -6,6 +6,11 @@ license: MIT
 authors:
   - Stephen Belanger <admin@stephenbelanger.com>
 
+dependencies:
+  kino-hw:
+    github: garnet-engine/kino-hw
+    branch: main
+
 development_dependencies:
   kino-mp4:
     github: garnet-engine/kino-mp4
